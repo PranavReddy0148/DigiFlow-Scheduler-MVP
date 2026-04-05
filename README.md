@@ -106,3 +106,6 @@ The heart of DigiFlow is the `scheduler.py` module, which uses Google's CP-SAT s
 The application is split into two distinct user experiences to serve two different user personas, both powered by the same secure API:
 1.  **The Manager UI** is data-dense, providing powerful tools for planning, analysis, and oversight.
 2.  **The Operator UI** is information-sparse, designed for speed and clarity in a busy factory environment. This real-time feedback loop is what keeps the manager's plan in sync with reality.
+
+
+Hi Pranav
